@@ -21,3 +21,5 @@ webページのヘッダーと同じものと思ってよい。全てのペー�
 
 サイドバーと同様に枠内にmarkdownを記述できる。
 
+# GitHub Wiki のベストプラクティス
+https://github.com/MyHoneyBadger/awesome-github-wiki
