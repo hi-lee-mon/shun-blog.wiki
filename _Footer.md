@@ -1,0 +1,1 @@
+[全体ナレッジ](https://google.com)
