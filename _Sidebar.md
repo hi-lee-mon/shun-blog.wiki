@@ -1,2 +1,2 @@
 ### GitHub
-* [GitHubナレッジ](https://github.com/hi-lee-mon/shun-blog/wiki/%E8%A8%AD%E8%A8%88)
+* [GitHubナレッジ](https://github.com/hi-lee-mon/shun-blog/wiki/GitHub-%E3%83%8A%E3%83%AC%E3%83%83%E3%82%B8)
